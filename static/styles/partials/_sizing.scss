@@ -1,0 +1,49 @@
+.h-section {
+  @media screen and (min-width: $tablet-width) {
+    min-height: $section-height;
+  }
+  @media screen and (min-width: $small-screen) and (max-width: $tablet-width) {
+    min-height: 30rem;
+  }
+  @media screen and (max-width: $tablet-width) {
+    padding-bottom: 2rem;
+  }
+}
+.h-footer {
+  min-height: $footer-height;
+}
+.mw-10 {
+  min-width: 10rem;
+}
+.w-94 {
+  width: 94%;
+}
+.w6 {
+  width: 32rem;
+}
+.h7 {
+  height: 32rem;
+}
+.h6 {
+  height: 32rem;
+}
+.h5-25 {
+  height: 22rem;
+}
+.h5-5 {
+  height: 28rem;
+}
+
+// text size
+.ts-subtext {
+  font-size: 24px;
+}
+.ts-text {
+  font-size: 30px;
+}
+.ts-title {
+  font-size: 48px;
+}
+.paypal-button {
+  width: 11rem;
+}
